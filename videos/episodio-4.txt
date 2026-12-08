@@ -1,0 +1,34 @@
+Culebron: Gané el coche en una ronda. A ver cuántas veces funciona lo de
+Culebron: cambiar si repetimos el concurso. Usamos tres tarjetas: un coche y
+Culebron: dos cabras.
+Davicin: Barajamos antes de cada ronda. Elijo la uno sin mirar y tú, que
+Davicin: haces de presentador, enseñas una cabra de otra puerta. Con el mismo
+Davicin: reparto vemos qué habría pasado al mantener y al cambiar.
+Culebron: Antes de empezar, mi hipótesis: cambiar ganará más a menudo. ¿Lo
+Culebron: apuntamos antes de ver los números?
+Davicin: Primera tanda: doce rondas. Cambiar habría ganado ocho veces. La
+Davicin: frecuencia relativa es ocho dividido entre doce: las victorias entre
+Davicin: todas las pruebas.
+Culebron: Y mantener habría ganado cuatro. Ocho de doce es dos tercios.
+Culebron: ¿Siempre sale justo lo que dice la teoría?
+Davicin: Probamos otras treinta rondas siguiendo las mismas reglas. Cambiar
+Davicin: gana veintidós veces. Dividimos veintidós entre treinta:
+Davicin: aproximadamente setenta y tres de cada cien.
+Culebron: El ordenador puede repetir el mismo juego muchas más veces. En mil
+Culebron: doscientas rondas, cambiar gana setecientas noventa. Eso es
+Culebron: aproximadamente un sesenta y seis por ciento.
+Davicin: Dos tercios sigue siendo la probabilidad teórica de ganar si
+Davicin: cambias. En doce rondas nos salió justo, y en treinta nos alejamos.
+Davicin: Con muchas repeticiones suele acercarse, pero no tiene que coincidir
+Davicin: exactamente.
+Locutor: Y las cabras se llevan la vuelta de honor.
+Culebron: Un momento. ¿Esa cabra lleva mi bocadillo?
+Davicin: Le he dado la mitad para que se estuviera quieta en la foto. Es la
+Davicin: otra cabra la que lleva la otra mitad.
+Culebron: ¡Nene, se han repartido el bocadillo! Como les dé las llaves, se
+Culebron: plantan en Osijek. Y vosotros, el catorce de marzo, haced el
+Culebron: concurso en clase. Antes de jugar, escribid vuestra hipótesis.
+Davicin: Barajad en cada ronda, mantened las reglas y sumad los datos de
+Davicin: todos los equipos. ¿Cómo se compara vuestra frecuencia con la
+Davicin: probabilidad teórica?
+Davicin: Culebrón, la cabra no puede corregir. ¡Se ha comido la plantilla!

@@ -1,0 +1,35 @@
+Culebron: Hay que entrenar para El Gran Portazo. Mira mi dado. Desde que le
+Culebron: puse un tornillo, casi siempre sale seis.
+Davicin: Así cualquiera saca un seis. Vamos a jugar con una moneda
+Davicin: equilibrada. Si quiero sacar cara, ¿qué resultados pueden salir?
+Culebron: Cara y cruz. Como la moneda está equilibrada, las dos tienen la
+Culebron: misma probabilidad.
+Davicin: Solo cara me da el punto. Un caso favorable y dos posibles. Así que
+Davicin: la probabilidad de que yo gane esta ronda es uno entre dos, un
+Davicin: medio.
+Culebron: Ahí va la regla de Laplace. Casos favorables entre casos posibles.
+Culebron: Arriba, los resultados que me sirven. Abajo, todos los resultados
+Culebron: que pueden salir.
+Davicin: Eso funciona si cada resultado elemental tiene la misma
+Davicin: probabilidad. Siguiente prueba: dado equilibrado, y ganas si sale
+Davicin: par. ¿Qué ponemos abajo?
+Culebron: Seis. El uno, dos, tres, cuatro, cinco y seis. Todas esas caras
+Culebron: tienen la misma probabilidad de quedar arriba.
+Davicin: Arriba solo van dos, cuatro y seis. Son los tres que te dan el
+Davicin: punto. Tres de seis es un medio. Empate con mi moneda.
+Davicin: ¡Belligooooool!
+Culebron: Nene, que has acertado una fracción, no has ganado la Champions.
+Davicin: Déjame celebrar, hombre.
+Culebron: Sacar par con este dado y sacar cara con la moneda tienen la misma
+Culebron: probabilidad. Un medio, o sea, un cincuenta por ciento. Eso no
+Culebron: significa que tengas que acertar exactamente una vez cada dos
+Culebron: lanzamientos.
+Davicin: En tu dado trucado algunas caras salen más que otras. Contarlas como
+Davicin: si todas fueran igual de probables nos engañaría. Guárdalo para
+Davicin: hacer pisapapeles.
+Culebron: Si en el dado equilibrado quiero un seis, solo me vale una de las
+Culebron: seis caras. Sale un sexto, menos que la probabilidad de sacar par.
+Culebron: Guardo el dado. Mira, ahí está el plató. ¿Tú crees que allí nos
+Culebron: dejan hacer trampas?
+Davicin: Tú deja el tornillo en casa. Lo primero es escuchar las reglas del
+Davicin: concurso.

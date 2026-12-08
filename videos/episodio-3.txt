@@ -1,0 +1,41 @@
+Locutor: ¡El Gran Portazo! Colocamos al azar un coche, con la misma
+Locutor: probabilidad en cada puerta. Detrás de las otras dos, una cabra por
+Locutor: puerta.
+Culebron: Me quedo con la puerta uno. Tiene pinta de esconder un cochazo.
+Davicin: ¿Y eso cómo lo sabes?
+Culebron: Intuición de conductor.
+Davicin: Vale, al tuntún.
+Culebron: Como gane, me llevo el coche de Erasmus a Osijek. Con sitio para una
+Culebron: cabra, por si acaso.
+Locutor: Sé dónde está el coche. Siempre abro otra puerta que tenga cabra. Y
+Locutor: siempre te doy la opción de cambiar a la otra que queda cerrada.
+Culebron: ¡Una cabra en la tres! Quedan dos puertas cerradas. Yo diría que
+Culebron: tengo las mismas opciones con cualquiera de las dos.
+Davicin: ¿Tú qué harías? ¿Te quedas con la uno o cambias a la dos? Fíjate: el
+Davicin: presentador sabía qué puerta abrir para enseñar una cabra. Veamos
+Davicin: dónde podía estar el coche al principio.
+Davicin: Tu elección se queda en la uno. Primer ensayo: el coche ya está ahí.
+Davicin: El presentador puede abrir la dos o la tres. Si mantienes, ganas. Si
+Davicin: cambias, pierdes con cualquiera de las dos aperturas.
+Culebron: Segundo: el coche está en la dos. Tiene que abrir la tres. Mantener
+Culebron: la uno me da cabra. Cambiar a la dos me da coche.
+Davicin: Tercer ensayo: el coche está en la tres. El presentador tiene que
+Davicin: abrir la dos. Si cambias a la tres, ganas. Si mantienes la uno, te
+Davicin: toca cabra.
+Culebron: Espera. Si el coche está en la uno, el presentador puede abrir dos
+Culebron: puertas distintas. ¿Eso cuenta como dos casos?
+Davicin: Cuenta dónde estaba el coche al principio. Es una sola ubicación,
+Davicin: aunque el presentador pueda abrir dos puertas distintas. Cambiar
+Davicin: pierde con cualquiera de las dos.
+Culebron: Ahora lo veo. El coche podía estar en cualquiera de las tres
+Culebron: puertas, con la misma probabilidad. Si me quedo, gano en un caso de
+Culebron: tres. Si cambio, en dos de tres.
+Davicin: Si elegiste una cabra al principio, el presentador enseña la otra.
+Davicin: Así, la única puerta cerrada que queda para cambiar tiene el coche.
+Davicin: Eso pasa en dos de los tres repartos.
+Culebron: Vale. Cambio a la dos. Como salga otra cabra, que se siente de
+Culebron: copiloto.
+Davicin: ¡El coche! Has acertado. ¿Probamos otra vez a ver si cambiar sigue
+Davicin: saliendo a cuenta?
+Culebron: Sí, pero sin cabras. A ver quién las convence de que esto no se
+Culebron: cobra por ronda.

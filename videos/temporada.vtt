@@ -1,0 +1,573 @@
+WEBVTT
+
+1
+00:00:05.000 --> 00:00:09.703
+Locutor: ¡El Gran Portazo! Buscamos concursantes. En nuestro plató hay tres
+
+2
+00:00:09.703 --> 00:00:14.704
+Locutor: puertas y detrás de una te espera un coche. Apúntate y ven a jugar.
+
+3
+00:00:15.500 --> 00:00:19.589
+Culebron: ¡Lo he visto en la tele y ya me he inscrito! Voy a ganar. He traído
+
+4
+00:00:19.589 --> 00:00:22.946
+Culebron: una herradura, un trébol y mi calcetín de los exámenes.
+
+5
+00:00:23.625 --> 00:00:27.305
+Davicin: ¿Ese calcetín da suerte, Culebrón, o es para que todos abandonen el
+
+6
+00:00:27.305 --> 00:00:27.956
+Davicin: concurso?
+
+7
+00:00:28.583 --> 00:00:33.234
+Culebron: Para las dos cosas. Nene, entre Linares y Osijek tengo que repartir
+
+8
+00:00:33.234 --> 00:00:36.259
+Culebron: la suerte. El trébol dice que va a salir cara.
+
+9
+00:00:36.833 --> 00:00:40.735
+Davicin: Deja el trébol en el bolsillo. Vamos a tirar la moneda. Antes de que
+
+10
+00:00:40.735 --> 00:00:42.993
+Davicin: caiga, ¿qué resultados podemos anotar?
+
+11
+00:00:44.875 --> 00:00:49.937
+Culebron: Cara o cruz. Digo cara. Mi trébol también, aunque está nervioso.
+
+12
+00:00:50.625 --> 00:00:54.344
+Davicin: Cruz. Tu trébol ha fallado. La gracia es que sabíamos qué podía
+
+13
+00:00:54.344 --> 00:00:58.019
+Davicin: salir, pero no qué saldría esta vez. A eso lo llamamos un
+
+14
+00:00:58.019 --> 00:00:59.346
+Davicin: experimento aleatorio.
+
+15
+00:01:00.417 --> 00:01:04.778
+Culebron: Una ficha en la mesa y luego otra. Las cuento y hay dos. Para esto
+
+16
+00:01:04.778 --> 00:01:06.562
+Culebron: no me hace falta el trébol.
+
+17
+00:01:07.250 --> 00:01:11.684
+Davicin: Con dos fichas y las mismas condiciones, sí sabemos qué va a pasar.
+
+18
+00:01:11.684 --> 00:01:16.170
+Davicin: Eso es determinista. La moneda, en cambio, puede volver a salir cara
+
+19
+00:01:16.170 --> 00:01:16.461
+Davicin: o cruz.
+
+20
+00:01:17.333 --> 00:01:19.961
+Culebron: ¿Y si anoto cara en la siguiente tirada porque antes salió cruz?
+
+21
+00:01:20.542 --> 00:01:24.004
+Davicin: Puede volver a salir cruz. Si lanzamos la moneda en las mismas
+
+22
+00:01:24.004 --> 00:01:28.206
+Davicin: condiciones, los lanzamientos son independientes. Lo que salió antes
+
+23
+00:01:28.206 --> 00:01:31.278
+Davicin: no cambia la probabilidad de sacar cara o cruz ahora.
+
+24
+00:01:32.333 --> 00:01:37.543
+Culebron: ¿Y el dado? Puede salir uno, dos, tres, cuatro, cinco o seis. Yo
+
+25
+00:01:37.543 --> 00:01:40.154
+Culebron: quiero sacar un par para avanzar.
+
+26
+00:01:40.875 --> 00:01:45.773
+Davicin: Eso es un suceso. Reúne los resultados que cumplen una condición. Si
+
+27
+00:01:45.773 --> 00:01:50.526
+Davicin: la condición es sacar par, nos sirven el dos, el cuatro y el seis.
+
+28
+00:01:51.750 --> 00:01:55.915
+Culebron: ¡Cuatro! Eso cuenta, es par. Si hubiera salido cinco, la tirada
+
+29
+00:01:55.915 --> 00:01:59.691
+Culebron: también sería válida, pero no habría conseguido lo que quería.
+
+30
+00:02:00.583 --> 00:02:04.348
+Davicin: De las seis caras del dado, te valen tres. ¿Te apetece calcular qué
+
+31
+00:02:04.348 --> 00:02:06.953
+Davicin: probabilidad tienes de sacar una de esas tres?
+
+32
+00:02:07.583 --> 00:02:11.956
+Culebron: Sí. Me voy a entrenar con las matemáticas. El calcetín puede
+
+33
+00:02:11.956 --> 00:02:15.653
+Culebron: quedarse de suplente. Pero que se lave antes de entrar.
+
+34
+00:02:25.500 --> 00:02:29.720
+Culebron: Hay que entrenar para El Gran Portazo. Mira mi dado. Desde que le
+
+35
+00:02:29.720 --> 00:02:32.565
+Culebron: puse un tornillo, casi siempre sale seis.
+
+36
+00:02:33.250 --> 00:02:36.756
+Davicin: Así cualquiera saca un seis. Vamos a jugar con una moneda
+
+37
+00:02:36.756 --> 00:02:40.640
+Davicin: equilibrada. Si quiero sacar cara, ¿qué resultados pueden salir?
+
+38
+00:02:41.500 --> 00:02:45.005
+Culebron: Cara y cruz. Como la moneda está equilibrada, las dos tienen la
+
+39
+00:02:45.005 --> 00:02:46.242
+Culebron: misma probabilidad.
+
+40
+00:02:47.000 --> 00:02:51.431
+Davicin: Solo cara me da el punto. Un caso favorable y dos posibles. Así que
+
+41
+00:02:51.431 --> 00:02:55.357
+Davicin: la probabilidad de que yo gane esta ronda es uno entre dos, un
+
+42
+00:02:55.357 --> 00:02:55.929
+Davicin: medio.
+
+43
+00:02:57.208 --> 00:03:01.784
+Culebron: Ahí va la regla de Laplace. Casos favorables entre casos posibles.
+
+44
+00:03:01.784 --> 00:03:06.452
+Culebron: Arriba, los resultados que me sirven. Abajo, todos los resultados
+
+45
+00:03:06.452 --> 00:03:07.469
+Culebron: que pueden salir.
+
+46
+00:03:08.625 --> 00:03:12.136
+Davicin: Eso funciona si cada resultado elemental tiene la misma
+
+47
+00:03:12.136 --> 00:03:16.285
+Davicin: probabilidad. Siguiente prueba: dado equilibrado, y ganas si sale
+
+48
+00:03:16.285 --> 00:03:17.817
+Davicin: par. ¿Qué ponemos abajo?
+
+49
+00:03:19.792 --> 00:03:24.625
+Culebron: Seis. El uno, dos, tres, cuatro, cinco y seis. Todas esas caras
+
+50
+00:03:24.625 --> 00:03:28.155
+Culebron: tienen la misma probabilidad de quedar arriba.
+
+51
+00:03:28.958 --> 00:03:33.076
+Davicin: Arriba solo van dos, cuatro y seis. Son los tres que te dan el
+
+52
+00:03:33.076 --> 00:03:36.661
+Davicin: punto. Tres de seis es un medio. Empate con mi moneda.
+
+53
+00:03:38.042 --> 00:03:39.374
+Davicin: ¡Belligooooool!
+
+54
+00:03:40.708 --> 00:03:44.010
+Culebron: Nene, que has acertado una fracción, no has ganado la Champions.
+
+55
+00:03:44.292 --> 00:03:45.831
+Davicin: Déjame celebrar, hombre.
+
+56
+00:03:46.292 --> 00:03:50.192
+Culebron: Sacar par con este dado y sacar cara con la moneda tienen la misma
+
+57
+00:03:50.192 --> 00:03:53.855
+Culebron: probabilidad. Un medio, o sea, un cincuenta por ciento. Eso no
+
+58
+00:03:53.855 --> 00:03:57.598
+Culebron: significa que tengas que acertar exactamente una vez cada dos
+
+59
+00:03:57.598 --> 00:03:58.228
+Culebron: lanzamientos.
+
+60
+00:03:59.125 --> 00:04:03.594
+Davicin: En tu dado trucado algunas caras salen más que otras. Contarlas como
+
+61
+00:04:03.594 --> 00:04:07.540
+Davicin: si todas fueran igual de probables nos engañaría. Guárdalo para
+
+62
+00:04:07.540 --> 00:04:08.753
+Davicin: hacer pisapapeles.
+
+63
+00:04:09.750 --> 00:04:13.308
+Culebron: Si en el dado equilibrado quiero un seis, solo me vale una de las
+
+64
+00:04:13.308 --> 00:04:16.920
+Culebron: seis caras. Sale un sexto, menos que la probabilidad de sacar par.
+
+65
+00:04:17.917 --> 00:04:22.370
+Culebron: Guardo el dado. Mira, ahí está el plató. ¿Tú crees que allí nos
+
+66
+00:04:22.370 --> 00:04:23.801
+Culebron: dejan hacer trampas?
+
+67
+00:04:24.375 --> 00:04:27.931
+Davicin: Tú deja el tornillo en casa. Lo primero es escuchar las reglas del
+
+68
+00:04:27.931 --> 00:04:28.558
+Davicin: concurso.
+
+69
+00:04:38.460 --> 00:04:42.582
+Locutor: ¡El Gran Portazo! Colocamos al azar un coche, con la misma
+
+70
+00:04:42.582 --> 00:04:47.231
+Locutor: probabilidad en cada puerta. Detrás de las otras dos, una cabra por
+
+71
+00:04:47.231 --> 00:04:47.643
+Locutor: puerta.
+
+72
+00:04:48.502 --> 00:04:52.296
+Culebron: Me quedo con la puerta uno. Tiene pinta de esconder un cochazo.
+
+73
+00:04:52.877 --> 00:04:54.326
+Davicin: ¿Y eso cómo lo sabes?
+
+74
+00:04:54.585 --> 00:04:55.708
+Culebron: Intuición de conductor.
+
+75
+00:04:55.960 --> 00:04:57.027
+Davicin: Vale, al tuntún.
+
+76
+00:04:57.418 --> 00:05:01.634
+Culebron: Como gane, me llevo el coche de Erasmus a Osijek. Con sitio para una
+
+77
+00:05:01.634 --> 00:05:02.858
+Culebron: cabra, por si acaso.
+
+78
+00:05:03.377 --> 00:05:07.581
+Locutor: Sé dónde está el coche. Siempre abro otra puerta que tenga cabra. Y
+
+79
+00:05:07.581 --> 00:05:11.597
+Locutor: siempre te doy la opción de cambiar a la otra que queda cerrada.
+
+80
+00:05:12.543 --> 00:05:16.482
+Culebron: ¡Una cabra en la tres! Quedan dos puertas cerradas. Yo diría que
+
+81
+00:05:16.482 --> 00:05:19.682
+Culebron: tengo las mismas opciones con cualquiera de las dos.
+
+82
+00:05:20.377 --> 00:05:25.614
+Davicin: ¿Tú qué harías? ¿Te quedas con la uno o cambias a la dos? Fíjate: el
+
+83
+00:05:25.614 --> 00:05:30.782
+Davicin: presentador sabía qué puerta abrir para enseñar una cabra. Veamos
+
+84
+00:05:30.782 --> 00:05:33.701
+Davicin: dónde podía estar el coche al principio.
+
+85
+00:05:35.460 --> 00:05:39.819
+Davicin: Tu elección se queda en la uno. Primer ensayo: el coche ya está ahí.
+
+86
+00:05:39.819 --> 00:05:44.327
+Davicin: El presentador puede abrir la dos o la tres. Si mantienes, ganas. Si
+
+87
+00:05:44.327 --> 00:05:47.783
+Davicin: cambias, pierdes con cualquiera de las dos aperturas.
+
+88
+00:05:48.918 --> 00:05:53.612
+Culebron: Segundo: el coche está en la dos. Tiene que abrir la tres. Mantener
+
+89
+00:05:53.612 --> 00:05:57.262
+Culebron: la uno me da cabra. Cambiar a la dos me da coche.
+
+90
+00:05:58.418 --> 00:06:02.681
+Davicin: Tercer ensayo: el coche está en la tres. El presentador tiene que
+
+91
+00:06:02.681 --> 00:06:07.161
+Davicin: abrir la dos. Si cambias a la tres, ganas. Si mantienes la uno, te
+
+92
+00:06:07.161 --> 00:06:07.895
+Davicin: toca cabra.
+
+93
+00:06:09.002 --> 00:06:13.147
+Culebron: Espera. Si el coche está en la uno, el presentador puede abrir dos
+
+94
+00:06:13.147 --> 00:06:16.334
+Culebron: puertas distintas. ¿Eso cuenta como dos casos?
+
+95
+00:06:17.043 --> 00:06:20.770
+Davicin: Cuenta dónde estaba el coche al principio. Es una sola ubicación,
+
+96
+00:06:20.770 --> 00:06:24.351
+Davicin: aunque el presentador pueda abrir dos puertas distintas. Cambiar
+
+97
+00:06:24.351 --> 00:06:26.330
+Davicin: pierde con cualquiera de las dos.
+
+98
+00:06:27.460 --> 00:06:31.442
+Culebron: Ahora lo veo. El coche podía estar en cualquiera de las tres
+
+99
+00:06:31.442 --> 00:06:35.888
+Culebron: puertas, con la misma probabilidad. Si me quedo, gano en un caso de
+
+100
+00:06:35.888 --> 00:06:38.012
+Culebron: tres. Si cambio, en dos de tres.
+
+101
+00:06:39.293 --> 00:06:43.253
+Davicin: Si elegiste una cabra al principio, el presentador enseña la otra.
+
+102
+00:06:43.253 --> 00:06:47.273
+Davicin: Así, la única puerta cerrada que queda para cambiar tiene el coche.
+
+103
+00:06:47.273 --> 00:06:49.493
+Davicin: Eso pasa en dos de los tres repartos.
+
+104
+00:06:50.752 --> 00:06:55.601
+Culebron: Vale. Cambio a la dos. Como salga otra cabra, que se siente de
+
+105
+00:06:55.601 --> 00:06:56.147
+Culebron: copiloto.
+
+106
+00:06:59.752 --> 00:07:04.199
+Davicin: ¡El coche! Has acertado. ¿Probamos otra vez a ver si cambiar sigue
+
+107
+00:07:04.199 --> 00:07:05.411
+Davicin: saliendo a cuenta?
+
+108
+00:07:06.127 --> 00:07:09.866
+Culebron: Sí, pero sin cabras. A ver quién las convence de que esto no se
+
+109
+00:07:09.866 --> 00:07:11.035
+Culebron: cobra por ronda.
+
+110
+00:07:20.540 --> 00:07:24.345
+Culebron: Gané el coche en una ronda. A ver cuántas veces funciona lo de
+
+111
+00:07:24.345 --> 00:07:28.530
+Culebron: cambiar si repetimos el concurso. Usamos tres tarjetas: un coche y
+
+112
+00:07:28.530 --> 00:07:29.379
+Culebron: dos cabras.
+
+113
+00:07:30.082 --> 00:07:33.537
+Davicin: Barajamos antes de cada ronda. Elijo la uno sin mirar y tú, que
+
+114
+00:07:33.537 --> 00:07:37.614
+Davicin: haces de presentador, enseñas una cabra de otra puerta. Con el mismo
+
+115
+00:07:37.614 --> 00:07:40.766
+Davicin: reparto vemos qué habría pasado al mantener y al cambiar.
+
+116
+00:07:41.707 --> 00:07:45.523
+Culebron: Antes de empezar, mi hipótesis: cambiar ganará más a menudo. ¿Lo
+
+117
+00:07:45.523 --> 00:07:47.610
+Culebron: apuntamos antes de ver los números?
+
+118
+00:07:49.540 --> 00:07:53.524
+Davicin: Primera tanda: doce rondas. Cambiar habría ganado ocho veces. La
+
+119
+00:07:53.524 --> 00:07:57.694
+Davicin: frecuencia relativa es ocho dividido entre doce: las victorias entre
+
+120
+00:07:57.694 --> 00:07:58.877
+Davicin: todas las pruebas.
+
+121
+00:08:00.165 --> 00:08:04.184
+Culebron: Y mantener habría ganado cuatro. Ocho de doce es dos tercios.
+
+122
+00:08:04.184 --> 00:08:06.952
+Culebron: ¿Siempre sale justo lo que dice la teoría?
+
+123
+00:08:07.873 --> 00:08:12.092
+Davicin: Probamos otras treinta rondas siguiendo las mismas reglas. Cambiar
+
+124
+00:08:12.092 --> 00:08:15.440
+Davicin: gana veintidós veces. Dividimos veintidós entre treinta:
+
+125
+00:08:15.440 --> 00:08:18.168
+Davicin: aproximadamente setenta y tres de cada cien.
+
+126
+00:08:19.415 --> 00:08:23.208
+Culebron: El ordenador puede repetir el mismo juego muchas más veces. En mil
+
+127
+00:08:23.208 --> 00:08:26.930
+Culebron: doscientas rondas, cambiar gana setecientas noventa. Eso es
+
+128
+00:08:26.930 --> 00:08:29.635
+Culebron: aproximadamente un sesenta y seis por ciento.
+
+129
+00:08:31.082 --> 00:08:34.794
+Davicin: Dos tercios sigue siendo la probabilidad teórica de ganar si
+
+130
+00:08:34.794 --> 00:08:38.711
+Davicin: cambias. En doce rondas nos salió justo, y en treinta nos alejamos.
+
+131
+00:08:38.711 --> 00:08:42.688
+Davicin: Con muchas repeticiones suele acercarse, pero no tiene que coincidir
+
+132
+00:08:42.688 --> 00:08:43.415
+Davicin: exactamente.
+
+133
+00:08:44.790 --> 00:08:46.744
+Locutor: Y las cabras se llevan la vuelta de honor.
+
+134
+00:08:47.457 --> 00:08:50.309
+Culebron: Un momento. ¿Esa cabra lleva mi bocadillo?
+
+135
+00:08:50.915 --> 00:08:54.234
+Davicin: Le he dado la mitad para que se estuviera quieta en la foto. Es la
+
+136
+00:08:54.234 --> 00:08:55.888
+Davicin: otra cabra la que lleva la otra mitad.
+
+137
+00:08:56.540 --> 00:09:00.793
+Culebron: ¡Nene, se han repartido el bocadillo! Como les dé las llaves, se
+
+138
+00:09:00.793 --> 00:09:04.855
+Culebron: plantan en Osijek. Y vosotros, el catorce de marzo, haced el
+
+139
+00:09:04.855 --> 00:09:08.937
+Culebron: concurso en clase. Antes de jugar, escribid vuestra hipótesis.
+
+140
+00:09:09.623 --> 00:09:12.867
+Davicin: Barajad en cada ronda, mantened las reglas y sumad los datos de
+
+141
+00:09:12.867 --> 00:09:16.490
+Davicin: todos los equipos. ¿Cómo se compara vuestra frecuencia con la
+
+142
+00:09:16.490 --> 00:09:17.492
+Davicin: probabilidad teórica?
+
+143
+00:09:40.102 --> 00:09:43.890
+Davicin: Culebrón, la cabra no puede corregir. ¡Se ha comido la plantilla!

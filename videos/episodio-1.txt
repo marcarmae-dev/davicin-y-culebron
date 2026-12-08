@@ -1,0 +1,33 @@
+Locutor: ¡El Gran Portazo! Buscamos concursantes. En nuestro plató hay tres
+Locutor: puertas y detrás de una te espera un coche. Apúntate y ven a jugar.
+Culebron: ¡Lo he visto en la tele y ya me he inscrito! Voy a ganar. He traído
+Culebron: una herradura, un trébol y mi calcetín de los exámenes.
+Davicin: ¿Ese calcetín da suerte, Culebrón, o es para que todos abandonen el
+Davicin: concurso?
+Culebron: Para las dos cosas. Nene, entre Linares y Osijek tengo que repartir
+Culebron: la suerte. El trébol dice que va a salir cara.
+Davicin: Deja el trébol en el bolsillo. Vamos a tirar la moneda. Antes de que
+Davicin: caiga, ¿qué resultados podemos anotar?
+Culebron: Cara o cruz. Digo cara. Mi trébol también, aunque está nervioso.
+Davicin: Cruz. Tu trébol ha fallado. La gracia es que sabíamos qué podía
+Davicin: salir, pero no qué saldría esta vez. A eso lo llamamos un
+Davicin: experimento aleatorio.
+Culebron: Una ficha en la mesa y luego otra. Las cuento y hay dos. Para esto
+Culebron: no me hace falta el trébol.
+Davicin: Con dos fichas y las mismas condiciones, sí sabemos qué va a pasar.
+Davicin: Eso es determinista. La moneda, en cambio, puede volver a salir cara
+Davicin: o cruz.
+Culebron: ¿Y si anoto cara en la siguiente tirada porque antes salió cruz?
+Davicin: Puede volver a salir cruz. Si lanzamos la moneda en las mismas
+Davicin: condiciones, los lanzamientos son independientes. Lo que salió antes
+Davicin: no cambia la probabilidad de sacar cara o cruz ahora.
+Culebron: ¿Y el dado? Puede salir uno, dos, tres, cuatro, cinco o seis. Yo
+Culebron: quiero sacar un par para avanzar.
+Davicin: Eso es un suceso. Reúne los resultados que cumplen una condición. Si
+Davicin: la condición es sacar par, nos sirven el dos, el cuatro y el seis.
+Culebron: ¡Cuatro! Eso cuenta, es par. Si hubiera salido cinco, la tirada
+Culebron: también sería válida, pero no habría conseguido lo que quería.
+Davicin: De las seis caras del dado, te valen tres. ¿Te apetece calcular qué
+Davicin: probabilidad tienes de sacar una de esas tres?
+Culebron: Sí. Me voy a entrenar con las matemáticas. El calcetín puede
+Culebron: quedarse de suplente. Pero que se lave antes de entrar.

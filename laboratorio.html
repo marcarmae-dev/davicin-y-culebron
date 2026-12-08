@@ -1,0 +1,93 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Experimenta con monedas, dados y las tres puertas de El Gran Portazo.">
+  <title>El laboratorio · Davicin y Culebron</title>
+  <link rel="stylesheet" href="estilo.css">
+  <link rel="stylesheet" href="juegos.css">
+  <script defer src="juegos.js"></script>
+</head>
+<body>
+  <a class="skip" href="#contenido">Saltar al contenido</a>
+  <header class="site-header"><div class="nav wrap">
+    <a class="brand" href="index.html"><span aria-hidden="true">⚄</span><span>Davicin y Culebron</span></a>
+    <nav aria-label="Navegación principal"><a href="index.html#episodios">Episodios</a><a href="laboratorio.html" aria-current="page">Laboratorio</a><a href="reto.html">Reto final</a><a href="profesorado.html">Profesorado</a></nav>
+  </div></header>
+  <main class="juegos" id="contenido">
+    <div class="game-intro game-wrap">
+      <p class="game-kicker">El laboratorio</p>
+      <h1>Que decida el azar.</h1>
+      <p>Predice qué ocurrirá, juega y compara los resultados con lo que dicen las matemáticas.</p>
+      <nav class="game-jumps" aria-label="Experimentos"><a href="#monedas">Monedas</a><a href="#dados">Dados</a><a href="#portazo">El Gran Portazo</a></nav>
+    </div>
+    <div class="game-wrap lab-grid">
+      <section id="monedas" class="game-card" data-trials="coin">
+        <p class="game-kicker">Moneda equilibrada</p><h2>Cara o cruz</h2>
+        <p>Culebron lleva tres cruces y dice que ahora toca cara. ¿Cambiarías tu predicción después de una racha?</p>
+        <div class="trial-display"><span class="game-token coin" data-token aria-hidden="true">C</span><p data-status role="status">Aún no has lanzado.</p></div>
+        <div class="game-actions"><button data-roll="1">Lanzar</button><button data-roll="10">Simular 10</button><button data-roll="100">Simular 100</button><button class="game-quiet" data-reset>Reiniciar</button></div>
+        <p data-result>0 lanzamientos</p>
+        <div class="game-meter" aria-hidden="true"><span data-fill></span><i data-theory></i></div>
+        <p class="meter-legend"><span>Frecuencia relativa de cara</span><span>Marca teórica</span></p>
+        <ul class="game-chips" data-counts aria-label="Recuento por cara"></ul>
+        <details><summary>¿Qué debería observar?</summary><p>Cada lanzamiento independiente de una moneda equilibrada da cara con probabilidad 1/2. Al repetir muchas veces, la proporción de caras suele acercarse a 1/2. Una racha no obliga a que salga el otro lado.</p></details>
+      </section>
+      <section id="dados" class="game-card" data-trials="die">
+        <p class="game-kicker">Dado equilibrado</p><h2>El dado sin tornillo</h2>
+        <p>Culebron cambia el objetivo en cada prueba. Elige un suceso y localiza las caras que puntúan.</p>
+        <label for="tipo-sucesos">Suceso que quieres observar</label>
+        <select id="tipo-sucesos" data-event><option value="even">Sacar par</option><option value="greater">Sacar más de cuatro</option><option value="six">Sacar un seis</option></select>
+        <div class="trial-display"><span class="game-token die" data-token aria-hidden="true">⚄</span><p data-status role="status">Aún no has lanzado.</p></div>
+        <div class="game-actions"><button data-roll="1">Lanzar</button><button data-roll="100">Simular 100</button><button class="game-quiet" data-reset>Reiniciar</button></div>
+        <p data-result>0 lanzamientos</p>
+        <div class="game-meter" aria-hidden="true"><span data-fill></span><i data-theory></i></div>
+        <p class="meter-legend"><span>Frecuencia relativa del suceso</span><span>Marca teórica</span></p>
+        <ul class="game-chips" data-counts aria-label="Recuento por cara y caras favorables"></ul>
+        <details><summary>¿Y el dado trucado?</summary><p>El dado de este experimento es equilibrado. En el dado del tornillo, algunas caras podrían salir con mayor probabilidad que otras. En ese caso no podemos calcular la probabilidad contando caras como si fueran equiprobables. Podemos estimarla con muchas tiradas.</p></details>
+      </section>
+    </div>
+    <section id="portazo" class="game-wrap portazo">
+      <div class="game-intro portazo-intro"><p class="game-kicker">El concurso</p><h2>El Gran Portazo</h2><p>Tres puertas, dos cabras y un coche. El presentador sabe dónde está el coche, abre una puerta con cabra que tú no hayas elegido y siempre te ofrece cambiar.</p></div>
+      <div class="game-arena" aria-label="Plató de El Gran Portazo">
+        <div class="game-cast" aria-hidden="true"><img src="assets/culebron.webp" alt=""><img src="assets/davicin.webp" alt=""><img src="assets/presentador.webp" alt=""></div>
+        <div class="game-doors" role="group" aria-label="Puertas del concurso">
+          <button type="button" class="game-door" data-door="0" aria-label="Puerta 1" aria-pressed="false"><span class="door-prize"></span><span class="door-leaf" aria-hidden="true"><b>1</b></span></button>
+          <button type="button" class="game-door" data-door="1" aria-label="Puerta 2" aria-pressed="false"><span class="door-prize"></span><span class="door-leaf" aria-hidden="true"><b>2</b></span></button>
+          <button type="button" class="game-door" data-door="2" aria-label="Puerta 3" aria-pressed="false"><span class="door-prize"></span><span class="door-leaf" aria-hidden="true"><b>3</b></span></button>
+        </div>
+      </div>
+      <div class="game-card host-panel">
+        <p class="game-kicker">Presentador</p>
+        <p id="host-status" class="host-speech" role="status">Elige una puerta para empezar.</p>
+        <div class="game-actions"><button id="keep" disabled>Mantener</button><button id="swap" disabled>Cambiar</button><button id="next-round" class="game-quiet">Nueva partida</button></div>
+      </div>
+      <div class="game-card">
+        <h3>El marcador del plató</h3>
+        <p>Comparamos ambas estrategias sobre los mismos repartos, incluso cuando juegas a mano. El coche se coloca con la misma probabilidad en cada puerta.</p>
+        <p id="monty-count" role="status">Aún no hay partidas registradas.</p>
+        <div class="monty-bar"><span>Mantener · teoría 1/3</span><div class="game-meter" aria-hidden="true"><span id="keep-bar"></span><i style="left:33.333%"></i></div><b id="keep-count">—</b></div>
+        <div class="monty-bar"><span>Cambiar · teoría 2/3</span><div class="game-meter" aria-hidden="true"><span id="swap-bar"></span><i style="left:66.667%"></i></div><b id="swap-count">—</b></div>
+        <p class="meter-legend"><span>Frecuencia observada</span><span>Marca teórica</span></p>
+        <div class="game-actions"><button data-monty-batch="20">Simular 20</button><button data-monty-batch="100">Simular 100</button><button data-monty-batch="300">Simular 300</button><button id="monty-reset" class="game-quiet">Borrar recuento</button></div>
+        <details><summary>Ver los tres repartos iniciales</summary>
+          <p>Supón que has elegido la puerta 1. Cada ubicación inicial del coche tiene probabilidad 1/3.</p>
+          <table class="game-table"><thead><tr><th scope="col">Coche</th><th scope="col">El presentador abre</th><th scope="col">Ganas si…</th></tr></thead><tbody><tr><th scope="row">Puerta 1</th><td>Puerta 2 o 3</td><td>mantienes</td></tr><tr><th scope="row">Puerta 2</th><td>Puerta 3</td><td>cambias</td></tr><tr><th scope="row">Puerta 3</th><td>Puerta 2</td><td>cambias</td></tr></tbody></table>
+          <p>Mantener gana si acertaste de entrada. Cambiar gana si elegiste una cabra. Que el presentador pueda abrir dos puertas en el primer reparto no duplica ese reparto.</p>
+        </details>
+      </div>
+      <form class="game-card" id="portazo-reto">
+        <h3>El pronóstico de Davicin</h3>
+        <label for="portazo-guess">Con las reglas del concurso, ¿con qué probabilidad ganarías si cambias siempre?</label>
+        <div class="game-actions"><input id="portazo-guess" name="answer" placeholder="Fracción, decimal o porcentaje" autocomplete="off" aria-describedby="portazo-formato"><button type="submit">Comprobar</button></div>
+        <p id="portazo-formato">Usa una fracción equivalente, un decimal con al menos tres cifras si redondeas, o un porcentaje con el signo % y al menos una cifra decimal si redondeas. Se admite coma o punto decimal.</p>
+        <p id="portazo-feedback" class="quiz-status" role="status" hidden></p>
+        <img id="portazo-reward" class="quiz-reward" src="assets/celebracion.webp" alt="Davicin celebra con los brazos abiertos" loading="lazy" hidden>
+      </form>
+    </section>
+    <div class="game-wrap game-end"><a href="reto.html">Pon a prueba lo aprendido en el reto final →</a></div>
+  </main>
+  <footer class="footer"><div class="wrap"><a href="index.html">Davicin y Culebron</a><span>Donde las mates dan risa.</span></div></footer>
+</body>
+</html>
